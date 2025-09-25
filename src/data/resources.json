@@ -1,0 +1,12 @@
+{
+  "resources": [
+    { "id": "Water", "name": "Water", "emoji": "💧" },
+    { "id": "Barley", "name": "Barley", "emoji": "🌾" },
+    { "id": "Hops", "name": "Hops", "emoji": "🌿" },
+    { "id": "Yeast", "name": "Yeast", "emoji": "🧫" },
+    { "id": "Grapes", "name": "Grapes", "emoji": "🍇" },
+    { "id": "Tobacco", "name": "Tobacco", "emoji": "🍂" },
+    { "id": "Paper", "name": "Paper", "emoji": "📄" },
+    { "id": "Sunflower Seeds", "name": "Sunflower Seeds", "emoji": "🌻" }
+  ]
+}
