@@ -1,0 +1,56 @@
+[
+  {
+    "id": "beer-0001",
+    "name": "Beer",
+    "output": { "id": "Beer", "name": "Beer", "emoji": "🍺" },
+    "pattern": [
+      ["Barley", "Water", "Hops"],
+      [null, "Yeast", null],
+      [null, null, null]
+    ]
+  },
+  {
+    "id": "vodka-0001",
+    "name": "Vodka",
+    "output": { "id": "Vodka", "name": "Vodka", "emoji": "🍸" },
+    "pattern": [
+      ["Water", "Barley", null],
+      [null, "Yeast", null],
+      [null, null, null]
+    ]
+  },
+  {
+    "id": "wine-0001",
+    "name": "Wine",
+    "output": { "id": "Wine", "name": "Wine", "emoji": "🍷" },
+    "pattern": [
+      ["Grapes", "Grapes", "Grapes"],
+      [null, "Yeast", null],
+      [null, null, null]
+    ]
+  },
+  {
+    "id": "cigs-0001",
+    "name": "Cigarette Pack",
+    "output": {
+      "id": "Cigarette Pack",
+      "name": "Cigarette Pack",
+      "emoji": "🚬"
+    },
+    "pattern": [
+      ["Tobacco", "Paper", "Tobacco"],
+      [null, "Paper", null],
+      [null, null, null]
+    ]
+  },
+  {
+    "id": "gopnik-0001",
+    "name": "Gopnik",
+    "output": { "id": "Gopnik", "name": "Gopnik", "emoji": "🧢" },
+    "pattern": [
+      ["Sunflower Seeds", "Vodka", "Cigarette Pack"],
+      ["Beer", null, "Wine"],
+      [null, null, null]
+    ]
+  }
+]
