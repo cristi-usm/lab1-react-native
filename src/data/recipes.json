@@ -1,0 +1,26 @@
+[
+  {
+    "id": "axe",
+    "name": "Secure",
+    "description": "Un secure de bază din lemn și piatră.",
+    "image": "/images/axe.png",
+    "ingredients": ["wood", "stone"],
+    "isFinal": true
+  },
+  {
+    "id": "sword",
+    "name": "Sabie",
+    "description": "Sabie din fier și lemn.",
+    "image": "/images/sword.png",
+    "ingredients": ["wood", "iron"],
+    "isFinal": true
+  },
+  {
+    "id": "house",
+    "name": "Casă",
+    "description": "O casă mică din lemn și piatră.",
+    "image": "/images/house.png",
+    "ingredients": ["wood", "wood", "stone"],
+    "isFinal": true
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "wood",
+    "name": "Lemn",
+    "description": "O bucată simplă de lemn.",
+    "image": "/images/wood.png"
+  },
+  {
+    "id": "stone",
+    "name": "Piatră",
+    "description": "O piatră tare.",
+    "image": "/images/stone.png"
+  },
+  {
+    "id": "iron",
+    "name": "Fier",
+    "description": "Mineral brut de fier.",
+    "image": "/images/iron.png"
+  }
+]
